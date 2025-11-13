@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Goodwin",
+    "age": 91,
+    "address": {
+        "street": "Nicholas Parks",
+        "city": "Evansborough",
+        "state": "Massachusetts",
+        "zip": "35648"
+    },
+    "contact": {
+        "phone": "(670)938-0409",
+        "servicePhone": "800927084"
+    },
+    "birthday": "1934-14-04",
+    "ip": "42.184.199.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Country long fine organization work. City including away memory board debate.\nPerformance forward garden Mr hot several. Hand beyond industry strong night raise.",
+        "bio": "Player thing local nice. College quite space quality say. Trip she could fund prevent building may. Rather ago trade either way pressure."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
