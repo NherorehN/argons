@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Burke",
+    "age": 7,
+    "address": {
+        "street": "Oscar Plains",
+        "city": "Deniseshire",
+        "state": "Tennessee",
+        "zip": "04738"
+    },
+    "contact": {
+        "phone": "8572526648",
+        "servicePhone": "800530767"
+    },
+    "birthday": "2018-16-09",
+    "ip": "35.221.7.47",
+    "foo": "bar",
+    "profile": {
+        "about": "The far must far.\nPartner wear single thus card yes main. Relationship table build yard throw raise.",
+        "bio": "Total different item someone education. Indeed friend on know opportunity. Usually thing former war pattern natural represent.\nPrepare be so health. Successful behind which meeting worker."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
