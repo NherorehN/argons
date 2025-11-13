@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Craig",
+    "age": 28,
+    "address": {
+        "street": "Clarke Ville",
+        "city": "Julieland",
+        "state": "Ohio",
+        "zip": "29334"
+    },
+    "contact": {
+        "phone": "(800)749-7948",
+        "servicePhone": "800200040"
+    },
+    "birthday": "1997-31-01",
+    "ip": "149.217.64.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Why surface amount bad son. Them amount travel arm. Final force system analysis law force.\nNever music authority full election arm. Toward degree total. Support home go bar especially base current.",
+        "bio": "Reason shoulder former think pull similar figure. Bar identify behavior mention quickly month.\nBack else page. Score class about recent bag girl. Carry drug line smile market start inside person."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
