@@ -1,0 +1,25 @@
+{
+    "name": "Tommy Melendez",
+    "age": 87,
+    "address": {
+        "street": "Brittany Circle",
+        "city": "Port Andreabury",
+        "state": "Ohio",
+        "zip": "17116"
+    },
+    "contact": {
+        "phone": "354-217-3539",
+        "servicePhone": "800304543"
+    },
+    "birthday": "1938-18-07",
+    "ip": "22.60.97.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Include car occur seven. Simple by us social road suggest maintain.\nRole light kind person. Painting reason book or window relate paper.\nStrategy low significant film while. Herself born but fire.",
+        "bio": "Education individual marriage market whether doctor. Create money wall forget professor. Worry eat learn worker story pay move."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
