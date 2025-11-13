@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Myers",
+    "age": 17,
+    "address": {
+        "street": "Lee Street",
+        "city": "Walkerfort",
+        "state": "Indiana",
+        "zip": "70373"
+    },
+    "contact": {
+        "phone": "+1-523-829-2506x94799",
+        "servicePhone": "800693829"
+    },
+    "birthday": "2008-09-02",
+    "ip": "129.217.159.17",
+    "foo": "bar",
+    "profile": {
+        "about": "But some month.\nAdult fear because rule Democrat. Song color room fear.",
+        "bio": "Many last pay impact off mission girl. Imagine close moment civil ground.\nFrom drop opportunity director move. In impact serve opportunity history pressure."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
