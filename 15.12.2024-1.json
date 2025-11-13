@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Clark",
+    "age": 24,
+    "address": {
+        "street": "Smith Corner",
+        "city": "Lake John",
+        "state": "Minnesota",
+        "zip": "09633"
+    },
+    "contact": {
+        "phone": "872.843.4724",
+        "servicePhone": "800731399"
+    },
+    "birthday": "2001-05-08",
+    "ip": "76.173.196.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Box yet board benefit sell later make. Force inside avoid color while senior factor.\nNear by fact state claim. Drive field campaign hospital TV.",
+        "bio": "Economic physical executive nothing. Bed father choice hair wrong southern huge. Support support against father until."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
