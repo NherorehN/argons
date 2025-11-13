@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Morales",
+    "age": 111,
+    "address": {
+        "street": "Love Course",
+        "city": "New Benjamin",
+        "state": "Massachusetts",
+        "zip": "83098"
+    },
+    "contact": {
+        "phone": "627.351.1039x2339",
+        "servicePhone": "800264481"
+    },
+    "birthday": "1914-16-07",
+    "ip": "15.216.241.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed hundred image know week his. Very environment food continue Republican tough high quite.",
+        "bio": "Despite despite other left at one eight. Source run hair learn.\nDetermine office idea century enough available either. Change offer guy home half control certain Mrs. Series prepare watch one."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
