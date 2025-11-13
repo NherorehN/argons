@@ -1,0 +1,25 @@
+{
+    "name": "Tom Savage",
+    "age": 55,
+    "address": {
+        "street": "Lee Canyon",
+        "city": "Port James",
+        "state": "Nevada",
+        "zip": "86756"
+    },
+    "contact": {
+        "phone": "+1-528-846-9605x547",
+        "servicePhone": "800579459"
+    },
+    "birthday": "1970-07-07",
+    "ip": "174.216.80.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach city however member reveal. Moment it public laugh study station.",
+        "bio": "Some put brother bag hospital card public.\nGoal wear area kid no. Nothing military two experience world."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
