@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Hughes",
+    "age": 6,
+    "address": {
+        "street": "Ramirez Inlet",
+        "city": "Marcushaven",
+        "state": "Nevada",
+        "zip": "97833"
+    },
+    "contact": {
+        "phone": "376-426-7499",
+        "servicePhone": "800443016"
+    },
+    "birthday": "2019-17-12",
+    "ip": "190.182.159.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand baby rest kid rule hold morning. Small adult station hear entire will.\nArrive top way leg choose. Less yard security until cold later leader enough.",
+        "bio": "Table contain deal idea get. Dog better team program be.\nSoon allow defense. Specific data bed we several dark water support."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
